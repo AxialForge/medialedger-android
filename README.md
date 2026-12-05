@@ -1,7 +1,10 @@
 # MediaLedger Android
 
-Android client for [MediaLedger](https://github.com/AxialForge/medialedger). The server holds all the data; this app
-shows the server's own web UI in a full-screen WebView, so it always matches the server.
+<img src="docs/images/icon.png" width="96" align="right" alt="MediaLedger Android icon">
+
+MediaLedger Android is **the Android client for [MediaLedger](https://github.com/AxialForge/medialedger)**. The server holds all the data; this app shows the server's own web UI in a full-screen WebView, so it always matches the server.
+
+**[Website](https://axialforge.github.io/medialedger-android/)** · **[Download the latest version](https://github.com/AxialForge/medialedger-android/releases/latest/download/MediaLedger.apk)** · [Releases](https://github.com/AxialForge/medialedger-android/releases)
 
 ## Use
 
