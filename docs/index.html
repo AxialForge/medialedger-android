@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediaLedger for Android: your media ledger on your phone</title>
+<meta name="description" content="MediaLedger for Android is a free, open-source Android client for a MediaLedger server: sign in, see what&#x27;s new, continue watching and browse every page of your media ledger from your phone.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=0.3.1">
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">MediaLedger for Android</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="#how" class="opt">How it works</a>
+      <a href="#install">Install</a>
+      <a href="releases.html">Releases</a>
+      <a href="https://github.com/AxialForge/medialedger-android">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="in">
+    <div>
+      <h1>Your media ledger, in your pocket.</h1>
+      <p class="lede">MediaLedger for Android is the phone app for a <a href="https://github.com/AxialForge/medialedger" style="color:#fff">MediaLedger</a> server. Sign in with your MediaLedger account and you get a native home screen with your counts, Continue watching and Next up, and every other page of the server one tap away.</p>
+      <div class="cta">
+        <a class="btn pri" href="https://github.com/AxialForge/medialedger-android/releases/latest">Download the APK</a>
+        <a class="btn ghost" href="#install">How to install</a>
+      </div>
+      <p class="meta">Free and open source (MIT) · Android · needs a MediaLedger server · <a href="releases.html" style="color:#fff">All versions</a></p>
+    </div>
+    <img class="heroicon" src="images/hero-icon.png" alt="MediaLedger for Android icon">
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="in">
+    <span class="tag">Features</span>
+    <h2>What the app does</h2>
+    <div class="grid g3">
+<div class="card"><h3>A native home screen</h3><p>Library counts, Continue watching and Next up, drawn in the server's own colours.</p></div>
+<div class="card"><h3>Every server page</h3><p>Anything without a native screen yet opens inside the app as the server's own page, with the sidebar hidden for a phone.</p></div>
+<div class="card"><h3>Proper sign-in</h3><p>Your MediaLedger account, including two-factor codes if your account uses them.</p></div>
+<div class="card"><h3>Home or away</h3><p>Give a home address and, optionally, a Tailscale address. The first one that answers is used.</p></div>
+<div class="card"><h3>Bottom navigation</h3><p>The main pages are on a tab bar; the More tab lists every page, update checks and sign out.</p></div>
+<div class="card"><h3>Updates itself</h3><p>Checks GitHub Releases on launch and installs a newer version after you confirm.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="in">
+    <span class="tag">How it works</span>
+    <h2>What happens behind the scenes</h2>
+    <p class="lede">The server holds all the data. The app is a window onto it.</p>
+    <div class="grid g2">
+<div class="card"><h3>Nothing stored on the phone</h3><p>Your library, ratings and fixes stay on your MediaLedger server. The app only keeps the server addresses and your sign-in.</p></div>
+<div class="card"><h3>Talks only to your server</h3><p>Apart from the update check against GitHub, the app only connects to the addresses you give it.</p></div>
+<div class="card"><h3>Always matches the server</h3><p>Pages without a native screen are the server's own, so a server update shows up in the app straight away.</p></div>
+<div class="card"><h3>Redirects handled</h3><p>If your address redirects (for example http to https), the app follows it and remembers the new address.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in">
+    <span class="tag">Install</span>
+    <h2>Install</h2>
+    <div class="grid g2">
+<div>
+<h3>On your phone</h3>
+<ol class="steps">
+  <li>Download <code>MediaLedger.apk</code> from the <a href="https://github.com/AxialForge/medialedger-android/releases/latest">latest release</a> and allow "install unknown apps" when Android asks.</li>
+  <li>On first launch, enter your server's home address (for example <code>https://medialedger.home</code>) and, if you use it, a Tailscale address.</li>
+  <li>Sign in with your MediaLedger account.</li>
+</ol>
+<div class="note" role="note">
+<strong>You need a MediaLedger server</strong>
+<p>The app has no library of its own. Set up <a href="https://github.com/AxialForge/medialedger">MediaLedger</a> on a Raspberry Pi or other Linux box first.</p>
+</div>
+</div>
+<div>
+<h3>Build from source</h3>
+<pre><code>flutter pub get
+flutter build apk --release</code></pre>
+<p>Updates install over existing copies because release builds are signed with the same key.</p>
+</div>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <span class="tag">Questions</span>
+    <h2>Questions</h2>
+    <details><summary>Is it free?</summary><p>Yes. Free and open source under the MIT licence.</p></details>
+<details><summary>Does it work without a MediaLedger server?</summary><p>No. It's a client for the server's data and pages.</p></details>
+<details><summary>Is it on Google Play?</summary><p>No. Install the APK from GitHub Releases; the app keeps itself up to date from there.</p></details>
+<details><summary>How do I change the server address?</summary><p>Open the More tab and sign out. You can enter new addresses on the setup screen.</p></details>
+<details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/AxialForge/medialedger-android/issues">GitHub</a>.</p></details>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <span>MediaLedger for Android · MIT licence · © 2026 AxialForge</span>
+    <a href="releases.html">Releases</a>
+    <a href="https://github.com/AxialForge/medialedger-android">Source code</a>
+    <a href="https://github.com/AxialForge/medialedger">MediaLedger</a>
+    <a href="https://github.com/AxialForge/medialedger-android/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/medialedger-android/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
+</html>
